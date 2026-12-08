@@ -1,6 +1,8 @@
-# mem-press
+# jdeck-mem-press
 
-A tiny [btop](https://github.com/aristocratos/btop)-inspired terminal UI that shows **macOS memory pressure** as a single braille graph.
+A tiny [btop](https://github.com/aristocratos/btop)-inspired terminal UI that shows **macOS memory pressure** as a single braille graph, optimized for jDeck.
+
+Forked from https://github.com/henriquefalconer/mem-press.
 
 <img src="https://github.com/henriquefalconer/mem-press/blob/main/docs/screenshot.png?raw=true" width="68%" />
 
